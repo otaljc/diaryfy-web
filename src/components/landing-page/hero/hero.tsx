@@ -1,4 +1,5 @@
 import Image from "next/image";
+import dashboardImage from "@/../public/dashboard-image.avif"
 import { Button } from "@/components/ui/button";
 
 export function Hero() {
@@ -22,17 +23,19 @@ export function Hero() {
             <a href="#planos">Ver planos</a>
           </Button>
         </div>
-        <div className="mt-12 rounded-xl border-4 border-primary/10 bg-background/30 p-2 shadow-2xl shadow-primary/20 md:mt-16 md:p-4">
+       
           <Image
             alt="DiaryFy Dashboard Mockup"
-            className="rounded-lg"
-            data-ai-hint="dashboard dark"
-            height={675}
+            className="rounded-lg aspect-video object-contain mt-12"
             priority
-            src="https://picsum.photos/1200/675"
-            width={1200}
+            fetchPriority="high"
+            src={dashboardImage}
+            blurDataURL={dashboardImage.blurDataURL}
+            quality={100}
+            width={1920}
+            height={1080}
           />
-        </div>
+    
       </div>
     </main>
   );
