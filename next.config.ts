@@ -4,9 +4,9 @@ import type { NextConfig } from "next";
 
 const cspHeader = `
       default-src 'self' https://*.vercel-scripts.com www.googletagmanager.com https://www.google.com https://googleads.g.doubleclick.net;
-      script-src 'self' 'unsafe-eval' 'unsafe-inline' https://*.vercel-scripts.com https://www.googletagmanager.com https://googleads.g.doubleclick.net;
+      script-src 'self' 'unsafe-eval' 'unsafe-inline' https://*.vercel-scripts.com https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com;
       style-src 'self' 'unsafe-inline';
-      img-src 'self' data: https://picsum.photos https://*.picsum.photos www.googletagmanager.com https://www.google.com https://www.google.com.br;
+      img-src 'self' data: https://picsum.photos https://*.picsum.photos www.googletagmanager.com https://www.google.com https://www.google.com.br https://googleads.g.doubleclick.net https://google.com;
       font-src 'self' data:;
       media-src 'self';
       connect-src 'self' https://www.googletagmanager.com https://www.google.com;
