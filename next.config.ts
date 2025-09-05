@@ -3,13 +3,13 @@
 import type { NextConfig } from "next";
 
 const cspHeader = `
-      default-src 'self' https://*.vercel-scripts.com;
-      script-src 'self' 'unsafe-eval' 'unsafe-inline' https://*.vercel-scripts.com;
+      default-src 'self' https://*.vercel-scripts.com www.googletagmanager.com https://www.google.com https://googleads.g.doubleclick.net;
+      script-src 'self' 'unsafe-eval' 'unsafe-inline' https://*.vercel-scripts.com https://www.googletagmanager.com https://googleads.g.doubleclick.net;
       style-src 'self' 'unsafe-inline';
-      img-src 'self' data: https://picsum.photos https://*.picsum.photos;
+      img-src 'self' data: https://picsum.photos https://*.picsum.photos www.googletagmanager.com https://www.google.com https://www.google.com.br;
       font-src 'self' data:;
       media-src 'self';
-      connect-src 'self';
+      connect-src 'self' https://www.googletagmanager.com https://www.google.com;
       frame-ancestors 'self';
       form-action 'self';
       base-uri 'self';
