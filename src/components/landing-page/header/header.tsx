@@ -22,25 +22,19 @@ export function Header() {
         </div>
         <nav className="hidden items-center space-x-6 font-medium text-sm md:flex">
           {navLinks.slice(0, NAV_LINKS_TO_SHOW).map((link) => (
-            <Link
+            <a
               className="text-foreground/60 transition-colors hover:text-foreground/80"
               href={link.href}
               key={link.href}
             >
               {link.label}
-            </Link>
+            </a>
           ))}
         </nav>
-        <div className="flex flex-1 items-center justify-end space-x-4">
-          <nav className="hidden items-center space-x-6 font-medium text-sm md:flex">
-            <Link
-              className="text-foreground/60 transition-colors hover:text-foreground/80"
-              href="/login"
-            >
-              Login
-            </Link>
-          </nav>
-          <Button>Experimente grátis</Button>
+        <div className="flex flex-1 items-center justify-end">
+          <Button asChild>
+            <a href="#cta">Entrar na lista de espera</a>
+          </Button>
           <MobileMenu navLinks={navLinks} />
         </div>
       </div>

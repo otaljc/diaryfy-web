@@ -1,7 +1,6 @@
 "use client";
 
 import { Menu } from "lucide-react";
-import Link from "next/link";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
@@ -25,9 +24,9 @@ export function MobileMenu({ navLinks }: MobileMenuProps) {
   return (
     <Sheet onOpenChange={setIsOpen} open={isOpen}>
       <SheetTrigger asChild>
-        <Button className="md:hidden" size="icon" variant="ghost">
+        <Button className="ml-4 md:hidden" size="icon" variant="ghost">
           <Menu className="h-5 w-5" />
-          <span className="sr-only">Toggle Menu</span>
+          <span className="sr-only">Abrir Menu</span>
         </Button>
       </SheetTrigger>
       <SheetContent className="w-[300px] sm:w-[400px]" side="right">
@@ -39,14 +38,14 @@ export function MobileMenu({ navLinks }: MobileMenuProps) {
           <div className="mt-8 flex-grow px-4">
             <nav className="grid gap-6 font-medium text-lg">
               {navLinks.map((link) => (
-                <Link
+                <a
                   className="text-foreground/60 transition-colors hover:text-foreground/80"
                   href={link.href}
                   key={link.href}
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}
-                </Link>
+                </a>
               ))}
             </nav>
           </div>

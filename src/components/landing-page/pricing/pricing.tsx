@@ -1,5 +1,4 @@
 import { Check } from "lucide-react";
-import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -105,7 +104,7 @@ export function Pricing() {
                   className="w-full"
                   variant={plan.popular ? "default" : "outline"}
                 >
-                  <Link href="/signup">Assinar agora</Link>
+                  <a href="#cta">Entrar na lista de espera</a>
                 </Button>
               </CardFooter>
             </Card>

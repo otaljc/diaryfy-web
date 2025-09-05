@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
 export function Hero() {
@@ -17,10 +16,10 @@ export function Hero() {
         </p>
         <div className="flex justify-center gap-4">
           <Button asChild size="lg">
-            <Link href="/signup">Criar conta grátis</Link>
+            <a href="#cta">Entrar na lista de espera</a>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <Link href="#planos">Ver planos</Link>
+            <a href="#planos">Ver planos</a>
           </Button>
         </div>
         <div className="mt-12 rounded-xl border-4 border-primary/10 bg-background/30 p-2 shadow-2xl shadow-primary/20 md:mt-16 md:p-4">

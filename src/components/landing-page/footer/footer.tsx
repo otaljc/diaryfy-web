@@ -11,20 +11,6 @@ export function Footer() {
           &copy; {new Date().getFullYear()} DiaryFy. Todos os direitos
           reservados.
         </p>
-        <div className="flex gap-4">
-          <Link
-            className="text-muted-foreground text-sm hover:text-foreground"
-            href="#"
-          >
-            Termos
-          </Link>
-          <Link
-            className="text-muted-foreground text-sm hover:text-foreground"
-            href="#"
-          >
-            Privacidade
-          </Link>
-        </div>
       </div>
     </footer>
   );
