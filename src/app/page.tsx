@@ -11,9 +11,7 @@ export default function Home() {
   return (
     <>
       <Header />
-
       <Hero />
-
       <Features />
       <HowItWorks />
       <Pricing />

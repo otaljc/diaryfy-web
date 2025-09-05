@@ -35,7 +35,10 @@ const features = [
 
 export function Features() {
   return (
-    <section className="light-section py-10 md:py-16" id="funcionalidades">
+    <section
+      className="light-section px-6 py-10 md:px-0 md:py-16"
+      id="funcionalidades"
+    >
       <div className="container mx-auto">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <h2 className="font-bold font-headline text-3xl md:text-4xl">

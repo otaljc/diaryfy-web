@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function Hero() {
   return (
-    <main className="py-10 md:py-16">
+    <main className="px-6 py-10 md:px-0 md:py-16">
       <div className="container mx-auto text-center">
         <h1 className="mb-4 font-bold font-headline text-4xl tracking-tighter md:text-6xl">
           Agendamentos inteligentes.

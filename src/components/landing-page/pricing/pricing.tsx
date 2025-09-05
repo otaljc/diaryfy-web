@@ -55,7 +55,7 @@ const plans = [
 
 export function Pricing() {
   return (
-    <section className="py-10 md:py-16" id="planos">
+    <section className="px-6 py-10 md:px-0 md:py-16" id="planos">
       <div className="container mx-auto">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <h2 className="font-bold font-headline text-3xl md:text-4xl">

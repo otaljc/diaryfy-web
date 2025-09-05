@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 export function Cta() {
   return (
-    <section className="py-10 md:py-16">
+    <section className="px-6 py-10 md:px-0 md:py-16">
       <div className="container mx-auto text-center">
         <h2 className="font-bold font-headline text-3xl tracking-tight md:text-4xl">
           Está pronto para simplificar seus agendamentos?
